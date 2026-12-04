@@ -1,7 +1,33 @@
 {
- "generated_at": "2026-12-03T12:57:15.523Z",
+ "generated_at": "2026-12-04T08:16:45.649Z",
  "keep_hours": 48,
  "rows": [
+  {
+   "id": "successfactors:www.afuturewithus.com:1448522333",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "UAE National - Assistant Manager - AML I I Dubai | Financial Services| Orient Insurance PJSC",
+   "location": "United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/UAE-National-Assistant-Manager-AML-I-I-Dubai-Financial-Services-Orient-Insurance-PJSC/1448522333/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "16 Oct 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-04T08:16:36.127Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1449233833",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "UAE National - Assistant Manager Medical Claims I Dubai | Financial Services| Orient Insurance PJSC",
+   "location": "United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/UAE-National-Assistant-Manager-Medical-Claims-I-Dubai-Financial-Services-Orient-Insurance-PJSC/1449233833/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "18 Nov 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-04T08:16:36.127Z"
+  },
   {
    "id": "successfactors:jobdetails.nestle.com:1462581833",
    "source": "successfactors",
@@ -126,19 +152,6 @@
    "title": "UAE National | Service Advisor | Automotive | Al Futtaim Auto Center | Dubai",
    "location": "Dubai, United Arab Emirates",
    "url": "https://www.afuturewithus.com/job/Dubai-UAE-National-Service-Advisor-Automotive-Al-Futtaim-Auto-Center%C2%A0-Dubai/1462695133/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "2 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-03T12:57:05.611Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1462701033",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "UAE National | Job Controller | Al-Futtaim Automotive | Auto Center | Abu Dhabi - Mussafah",
-   "location": "Mussafah, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Mussafah-UAE-National-Job-Controller-Al-Futtaim-Automotive-Auto-Center%C2%A0-Abu-Dhabi-Mussafah/1462701033/",
    "posted_at": null,
    "posted_precision": "unknown",
    "listed_date": "2 Dec 2026",
