@@ -1,7 +1,59 @@
 {
- "generated_at": "2026-12-07T02:26:42.738Z",
+ "generated_at": "2026-12-07T11:59:54.612Z",
  "keep_hours": 48,
  "rows": [
+  {
+   "id": "successfactors:www.afuturewithus.com:1461646933",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Sales Assistant | Retail | IKEA Jebel Ali",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Dubai-Sales-Assistant-Retail-IKEA-Jebel-Ali/1461646933/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "30 Nov 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-07T11:59:45.010Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1463718233",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Finance Business Partner | Al- Futtaim Automotive | Finance",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Dubai-Finance-Business-Partner-Al-Futtaim-Automotive-Finance/1463718233/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "7 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-07T11:59:45.010Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1463811933",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "SAP S4 Innovation Lead (UAEN) | Corporate Services | GTDP",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Dubai-SAP-S4-Innovation-Lead-%28UAEN%29-Corporate-Services-GTDP/1463811933/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "7 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-07T11:59:45.010Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1463831433",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "UAEN Resolution Representative | Retail | IKEA YAS Island Abu Dhabi",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Abu-Dhabi-UAEN-Resolution-Representative-Retail-IKEA-YAS-Island-Abu-Dhabi/1463831433/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "7 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-07T11:59:45.010Z"
+  },
   {
    "id": "successfactors:www.afuturewithus.com:1463671333",
    "source": "successfactors",
