@@ -1,19 +1,71 @@
 {
- "generated_at": "2026-12-08T01:49:56.209Z",
+ "generated_at": "2026-12-08T13:04:14.319Z",
  "keep_hours": 48,
  "rows": [
   {
-   "id": "successfactors:www.afuturewithus.com:1461646933",
+   "id": "successfactors:careers.ega.ae:1452484533",
    "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Sales Assistant | Retail | IKEA Jebel Ali",
-   "location": "Dubai, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Dubai-Sales-Assistant-Retail-IKEA-Jebel-Ali/1461646933/",
+   "company": "Emirates Global Aluminium (EGA)",
+   "title": "Technician - Refractory & Civil",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://careers.ega.ae/job/Abu-Dhabi-Technician-Refractory-&-Civil/1452484533/",
    "posted_at": null,
    "posted_precision": "unknown",
-   "listed_date": "30 Nov 2026",
+   "listed_date": "",
    "second_hand": false,
-   "first_seen": "2026-12-07T11:59:45.010Z"
+   "first_seen": "2026-12-08T13:04:04.595Z"
+  },
+  {
+   "id": "successfactors:careers.ega.ae:1464203533",
+   "source": "successfactors",
+   "company": "Emirates Global Aluminium (EGA)",
+   "title": "Executive Assistant (UAE National)",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://careers.ega.ae/job/Abu-Dhabi-Executive-Assistant-%28UAE-National%29/1464203533/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "",
+   "second_hand": false,
+   "first_seen": "2026-12-08T13:04:04.595Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1448473933",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Asst. Category Manager - Make Up | Retail | Watsons | UAE",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Dubai-Asst_-Category-Manager-Make-Up-Retail-Watsons-UAE/1448473933/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "14 Nov 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-08T13:04:04.595Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1461025633",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Interior Designer | Retail | IKEA Jebel Ali",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Dubai-Interior-Designer-Retail-IKEA-Jebel-Ali/1461025633/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "26 Nov 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-08T13:04:04.595Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1464104033",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Pricing Specialist | Group Financial Services | Al Futtaim Financial Services",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Dubai-Pricing-Specialist-Group-Financial-Services-Al-Futtaim-Financial-Services/1464104033/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "8 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-08T13:04:04.595Z"
   },
   {
    "id": "successfactors:www.afuturewithus.com:1463718233",
@@ -66,32 +118,6 @@
    "listed_date": "6 Dec 2026",
    "second_hand": false,
    "first_seen": "2026-12-06T20:58:33.716Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1450459433",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Reception Supervisor | Al-Futtaim Electric Mobility | BYD",
-   "location": "Dubai, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Dubai-Reception-Supervisor-Al-Futtaim-Electric-Mobility-BYD/1450459433/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "20 Nov 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-06T12:41:00.305Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1463658233",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Nursing Lead - HealthHub - Al Futtaim Health - Arabian Center - Dubai",
-   "location": "United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Nursing-Lead-HealthHub-Al-Futtaim-Health-Arabian-Center-Dubai/1463658233/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "6 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-06T12:41:00.305Z"
   }
  ]
 }
