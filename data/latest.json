@@ -1,7 +1,59 @@
 {
- "generated_at": "2026-12-11T08:00:42.539Z",
+ "generated_at": "2026-12-12T01:25:55.037Z",
  "keep_hours": 48,
  "rows": [
+  {
+   "id": "successfactors:jobdetails.nestle.com:1465399233",
+   "source": "successfactors",
+   "company": "Nestle",
+   "title": "Senior Manager, Sales",
+   "location": "Dubai, AE, 52185",
+   "url": "https://jobdetails.nestle.com/job/Dubai-Senior-Manager%2C-Sales-52185/1465399233/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "Dec 11, 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-12T01:25:42.588Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1465447233",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Food Administrative Assistant | Retail | IKEA Jebel Ali",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Dubai-Food-Administrative-Assistant-Retail-IKEA-Jebel-Ali/1465447233/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "11 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-12T01:25:42.588Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1465450133",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Regional Food Commercial Manager | Retail | IKEA RSO Jebel Ali",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Dubai-Regional-Food-Commercial-Manager-Retail-IKEA-RSO-Jebel-Ali/1465450133/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "11 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-12T01:25:42.588Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1465457033",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Cafe Customer Service Associate | Retail | M&S - Cafe | UAE",
+   "location": "United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Cafe-Customer-Service-Associate-Retail-M&S-Cafe-UAE/1465457033/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "11 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-12T01:25:42.588Z"
+  },
   {
    "id": "successfactors:www.afuturewithus.com:1465317733",
    "source": "successfactors",
@@ -38,19 +90,6 @@
    "posted_at": null,
    "posted_precision": "unknown",
    "listed_date": "18 Nov 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-10T16:00:05.449Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1457104833",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Demand & Supply Planner | Retail | ACE Hardware",
-   "location": "Dubai, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Dubai-Demand-&-Supply-Planner-Retail-ACE-Hardware/1457104833/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "13 Nov 2026",
    "second_hand": false,
    "first_seen": "2026-12-10T16:00:05.449Z"
   },
@@ -157,84 +196,6 @@
    "listed_date": "10 Dec 2026",
    "second_hand": false,
    "first_seen": "2026-12-10T16:00:05.449Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1458965133",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Senior Manager - Product Marketing | Al-Futtaim Automotive",
-   "location": "Dubai, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Dubai-Senior-Manager-Product-Marketing-Al-Futtaim-Automotive/1458965133/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "19 Nov 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-09T11:06:49.241Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1464460533",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Registered Nurse - HealthHub - Al Futtaim Health - Al Qusais - Dubai",
-   "location": "United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Registered-Nurse-HealthHub-Al-Futtaim-Health-Al-Qusais-Dubai/1464460533/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "9 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-09T11:06:49.241Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1464532133",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Guest Relation Officer (UAEN) | Al-Futtaim Automotive | Fujairah",
-   "location": "United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Guest-Relation-Officer-%28UAEN%29-Al-Futtaim-Automotive-Fujairah/1464532133/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "9 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-09T11:06:49.241Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1464532333",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Guest Relation Officer (UAEN) | Al-Futtaim Automotive | Dubai",
-   "location": "United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Guest-Relation-Officer-%28UAEN%29-Al-Futtaim-Automotive-Dubai/1464532333/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "9 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-09T11:06:49.241Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1464594533",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "UAEN Jr. Process & Compliance Analyst | Retail | Dubai",
-   "location": "Dubai, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Dubai-UAEN-Jr_-Process-&-Compliance-Analyst-Retail-Dubai/1464594533/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "9 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-09T11:06:49.241Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1464610133",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Inbound Sales Executive - Dubai I | Financial Services| Orient Insurance PJSC",
-   "location": "United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Inbound-Sales-Executive-Dubai-I-Financial-Services-Orient-Insurance-PJSC/1464610133/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "9 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-09T11:06:49.241Z"
   }
  ]
 }
