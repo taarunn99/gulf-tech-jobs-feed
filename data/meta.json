@@ -1,13 +1,13 @@
 {
- "started_at": "2026-12-12T01:25:42.588Z",
- "finished_at": "2026-12-12T01:25:55.037Z",
+ "started_at": "2026-12-12T16:01:44.449Z",
+ "finished_at": "2026-12-12T16:01:57.659Z",
  "first_run": false,
  "sources": {
   "successfactors:www.afuturewithus.com": {
    "ok": true,
    "status": 200,
    "listed": 170,
-   "new": 3
+   "new": 0
   },
   "successfactors:careers.ega.ae": {
    "ok": true,
@@ -25,7 +25,7 @@
    "ok": true,
    "status": 200,
    "listed": 3,
-   "new": 1
+   "new": 0
   },
   "successfactors:jobsearch.alstom.com": {
    "ok": true,
@@ -38,15 +38,15 @@
   {
    "host": "mastercard.wd1.myworkdayjobs.com",
    "status": 429,
-   "ms": 84,
+   "ms": 70,
    "total": null
   },
   {
    "host": "visa.wd5.myworkdayjobs.com",
    "status": 429,
-   "ms": 71,
+   "ms": 25,
    "total": null
   }
  ],
- "rows": 15
+ "rows": 5
 }
