@@ -1,5 +1,84 @@
 {
- "generated_at": "2026-12-14T10:02:07.220Z",
+ "generated_at": "2026-12-15T07:34:30.695Z",
  "keep_hours": 48,
- "rows": []
+ "rows": [
+  {
+   "id": "successfactors:careers.ega.ae:1465889533",
+   "source": "successfactors",
+   "company": "Emirates Global Aluminium (EGA)",
+   "title": "Associate Manager - Business Partner (UAE National)",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://careers.ega.ae/job/Abu-Dhabi-Associate-Manager-Business-Partner-%28UAE-National%29/1465889533/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "",
+   "second_hand": false,
+   "first_seen": "2026-12-15T07:34:20.904Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1449904633",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Project Coordinator | Real Estate | Construction",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Dubai-Project-Coordinator-Real-Estate-Construction/1449904633/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "19 Nov 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-15T07:34:20.904Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1465751133",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Reception Supervisor I Al-Futtaim Distribution | Genesis",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Abu-Dhabi-Reception-Supervisor-I-Al-Futtaim-Distribution-Genesis/1465751133/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "14 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-15T07:34:20.904Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1466073233",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Cost Clerk | Al-Futtaim Electric Mobility | BYD",
+   "location": "United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Cost-Clerk-Al-Futtaim-Electric-Mobility-BYD/1466073233/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "14 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-15T07:34:20.904Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1466123133",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Sales Manager - Retail | Al-Futtaim Motors | Toyota Abu Dhabi",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Abu-Dhabi-Sales-Manager-Retail-Al-Futtaim-Motors-Toyota-Abu-Dhabi/1466123133/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "15 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-15T07:34:20.904Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1466130633",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Service Advisor | Al-Futtaim Motors | Toyota Abu Dhabi",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Abu-Dhabi-Service-Advisor-Al-Futtaim-Motors-Toyota-Abu-Dhabi/1466130633/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "15 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-15T07:34:20.904Z"
+  }
+ ]
 }
