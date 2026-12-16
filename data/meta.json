@@ -1,19 +1,17 @@
 {
- "started_at": "2026-12-16T14:36:02.733Z",
- "finished_at": "2026-12-16T14:36:16.406Z",
+ "started_at": "2026-12-16T22:24:04.317Z",
+ "finished_at": "2026-12-16T22:24:39.943Z",
  "first_run": false,
  "sources": {
   "successfactors:www.afuturewithus.com": {
-   "ok": true,
-   "status": 200,
-   "listed": 170,
-   "new": 10
+   "ok": false,
+   "error": "fetch failed"
   },
   "successfactors:careers.ega.ae": {
    "ok": true,
    "status": 200,
    "listed": 11,
-   "new": 1
+   "new": 0
   },
   "successfactors:jobs.halliburton.com": {
    "ok": true,
@@ -22,31 +20,27 @@
    "new": 0
   },
   "successfactors:jobdetails.nestle.com": {
-   "ok": true,
-   "status": 200,
-   "listed": 3,
-   "new": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   "successfactors:jobsearch.alstom.com": {
-   "ok": true,
-   "status": 200,
-   "listed": 1,
-   "new": 0
+   "ok": false,
+   "error": "fetch failed"
   }
  },
  "workday_test": [
   {
    "host": "mastercard.wd1.myworkdayjobs.com",
    "status": 429,
-   "ms": 106,
+   "ms": 49,
    "total": null
   },
   {
    "host": "visa.wd5.myworkdayjobs.com",
    "status": 429,
-   "ms": 91,
+   "ms": 54,
    "total": null
   }
  ],
- "rows": 19
+ "rows": 2
 }
