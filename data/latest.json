@@ -1,7 +1,33 @@
 {
- "generated_at": "2026-12-17T08:56:29.242Z",
+ "generated_at": "2026-12-17T15:44:49.728Z",
  "keep_hours": 48,
  "rows": [
+  {
+   "id": "successfactors:www.afuturewithus.com:1466123133",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Sales Manager - Retail | Al-Futtaim Motors | Toyota Abu Dhabi",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Abu-Dhabi-Sales-Manager-Retail-Al-Futtaim-Motors-Toyota-Abu-Dhabi/1466123133/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "15 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-17T15:44:30.868Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1467258233",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Parts Advisor | Al-Futtaim Automotive | Auto Centers",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Abu-Dhabi-Parts-Advisor-Al-Futtaim-Automotive-Auto-Centers/1467258233/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "17 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-17T15:44:30.868Z"
+  },
   {
    "id": "successfactors:www.afuturewithus.com:1467086033",
    "source": "successfactors",
