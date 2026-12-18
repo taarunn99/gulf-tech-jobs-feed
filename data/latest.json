@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T02:42:27.431Z",
+ "generated_at": "2026-12-18T08:53:15.038Z",
  "keep_hours": 48,
  "rows": [
   {
@@ -313,45 +313,6 @@
    "listed_date": "16 Dec 2026",
    "second_hand": false,
    "first_seen": "2026-12-16T14:36:02.733Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1422953533",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Finance Manager | Al- Futtaim Automotive | Finance",
-   "location": "Dubai, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Dubai-Finance-Manager-Al-Futtaim-Automotive-Finance/1422953533/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "21 Nov 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-16T03:14:35.234Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1466320033",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Cost Clerk | Al- Futtaim Automotive | Honda & Trading Enterprises",
-   "location": "Dubai, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Dubai-Cost-Clerk-Al-Futtaim-Automotive-Honda-&-Trading-Enterprises/1466320033/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "15 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-16T03:14:35.234Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1466325533",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Senior Manager - Data Science | Al- Futtaim Automotive",
-   "location": "Dubai, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Dubai-Senior-Manager-Data-Science-Al-Futtaim-Automotive/1466325533/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "15 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-16T03:14:35.234Z"
   }
  ]
 }
