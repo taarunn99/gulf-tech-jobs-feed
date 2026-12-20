@@ -1,7 +1,33 @@
 {
- "generated_at": "2026-12-20T11:14:12.712Z",
+ "generated_at": "2026-12-20T16:13:39.373Z",
  "keep_hours": 48,
  "rows": [
+  {
+   "id": "successfactors:www.afuturewithus.com:1465039833",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Sales Consultant | Al-Futtaim Motors | Lexus",
+   "location": "Ras Al Khaimah, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Ras-Al-Khaimah-Sales-Consultant-Al-Futtaim-Motors-Lexus/1465039833/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "10 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-20T16:13:24.807Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1465039833",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Sales Consultant | Al-Futtaim Motors | Lexus",
+   "location": "Ras Al Khaimah, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Ras-Al-Khaimah-Sales-Consultant-Al-Futtaim-Motors-Lexus/1465039833/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "10 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-20T16:13:24.807Z"
+  },
   {
    "id": "successfactors:www.afuturewithus.com:1468024933",
    "source": "successfactors",
@@ -14,71 +40,6 @@
    "listed_date": "20 Dec 2026",
    "second_hand": false,
    "first_seen": "2026-12-20T11:14:01.679Z"
-  },
-  {
-   "id": "successfactors:careers.ega.ae:1467630833",
-   "source": "successfactors",
-   "company": "Emirates Global Aluminium (EGA)",
-   "title": "Associate Manager - Corp. Dev.",
-   "location": "Dubai, United Arab Emirates",
-   "url": "https://careers.ega.ae/job/Dubai-Associate-Manager-Corp_-Dev_/1467630833/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "",
-   "second_hand": false,
-   "first_seen": "2026-12-18T15:41:48.692Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1467684433",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Patient Relations Supervisor | Al Futtaim Health | Dubailand",
-   "location": "United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Patient-Relations-Supervisor-Al-Futtaim-Health-Dubailand/1467684433/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "18 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-18T15:41:48.692Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1467685833",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Patient Relations Executive I Al Futtaim Health | Dubailand",
-   "location": "United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Patient-Relations-Executive-I-Al-Futtaim-Health-Dubailand/1467685833/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "18 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-18T15:41:48.692Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1467687933",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Store Executive | Al Futtaim Health | Dubai",
-   "location": "United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Store-Executive-Al-Futtaim-Health-Dubai/1467687933/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "18 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-18T15:41:48.692Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1467755133",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Regional Operations Manager | Retail | UAE",
-   "location": "United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Regional-Operations-Manager-Retail-UAE/1467755133/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "18 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-18T15:41:48.692Z"
   }
  ]
 }
