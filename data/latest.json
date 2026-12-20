@@ -1,19 +1,45 @@
 {
- "generated_at": "2026-12-20T16:13:39.373Z",
+ "generated_at": "2026-12-20T20:10:11.169Z",
  "keep_hours": 48,
  "rows": [
   {
-   "id": "successfactors:www.afuturewithus.com:1465039833",
+   "id": "successfactors:www.afuturewithus.com:1464921433",
    "source": "successfactors",
    "company": "Al-Futtaim",
-   "title": "Sales Consultant | Al-Futtaim Motors | Lexus",
-   "location": "Ras Al Khaimah, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Ras-Al-Khaimah-Sales-Consultant-Al-Futtaim-Motors-Lexus/1465039833/",
+   "title": "Sales Manager- Used business | Al-Futtaim Automotive | FAMCO",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Dubai-Sales-Manager-Used-business-Al-Futtaim-Automotive-FAMCO/1464921433/",
    "posted_at": null,
    "posted_precision": "unknown",
    "listed_date": "10 Dec 2026",
    "second_hand": false,
-   "first_seen": "2026-12-20T16:13:24.807Z"
+   "first_seen": "2026-12-20T20:10:00.640Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1464931833",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "SGP Engineering- MEP",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Dubai-SGP-Engineering-MEP/1464931833/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "10 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-20T20:10:00.640Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1465035633",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Assistant General Manager Corporate Finance | Global Treasury | Group Finance",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Dubai-Assistant-General-Manager-Corporate-Finance-Global-Treasury-Group-Finance/1465035633/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "10 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-20T20:10:00.640Z"
   },
   {
    "id": "successfactors:www.afuturewithus.com:1465039833",
