@@ -1,7 +1,33 @@
 {
- "generated_at": "2026-12-22T01:50:41.340Z",
+ "generated_at": "2026-12-22T08:44:14.589Z",
  "keep_hours": 48,
  "rows": [
+  {
+   "id": "successfactors:careers.ega.ae:1468493933",
+   "source": "successfactors",
+   "company": "Emirates Global Aluminium (EGA)",
+   "title": "Senior Officer - Chartering Operations",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://careers.ega.ae/job/Abu-Dhabi-Senior-Officer-Chartering-Operations/1468493933/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "",
+   "second_hand": false,
+   "first_seen": "2026-12-22T08:44:04.030Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1460888633",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Sales Supply & Support Group Leader | Retail | IKEA YAS",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Abu-Dhabi-Sales-Supply-&-Support-Group-Leader-Retail-IKEA-YAS/1460888633/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "26 Nov 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-22T08:44:04.030Z"
+  },
   {
    "id": "successfactors:jobdetails.nestle.com:1468217933",
    "source": "successfactors",
@@ -22,19 +48,6 @@
    "title": "Senior Sales Executive - Generator Set Exports | Al-Futtaim Automotive | FAMCO | Dubai",
    "location": "Dubai, United Arab Emirates",
    "url": "https://www.afuturewithus.com/job/Dubai-Senior-Sales-Executive-Generator-Set-Exports-Al-Futtaim-Automotive-FAMCO-Dubai/1445007533/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "4 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-21T19:32:32.147Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1454712933",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Assistant Nurse | OPD | HealthHub Day Surgery Unit | Dubai Festival City",
-   "location": "United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Assistant-Nurse-OPD-HealthHub-Day-Surgery-Unit-Dubai-Festival-City/1454712933/",
    "posted_at": null,
    "posted_precision": "unknown",
    "listed_date": "4 Dec 2026",
