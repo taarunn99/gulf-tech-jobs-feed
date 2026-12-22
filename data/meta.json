@@ -1,13 +1,13 @@
 {
- "started_at": "2026-12-22T16:14:47.073Z",
- "finished_at": "2026-12-22T16:15:01.190Z",
+ "started_at": "2026-12-22T21:33:20.678Z",
+ "finished_at": "2026-12-22T21:33:33.913Z",
  "first_run": false,
  "sources": {
   "successfactors:www.afuturewithus.com": {
    "ok": true,
    "status": 200,
    "listed": 148,
-   "new": 2
+   "new": 1
   },
   "successfactors:careers.ega.ae": {
    "ok": true,
@@ -38,15 +38,15 @@
   {
    "host": "mastercard.wd1.myworkdayjobs.com",
    "status": 429,
-   "ms": 58,
+   "ms": 107,
    "total": null
   },
   {
    "host": "visa.wd5.myworkdayjobs.com",
    "status": 429,
-   "ms": 51,
+   "ms": 62,
    "total": null
   }
  ],
- "rows": 22
+ "rows": 19
 }
