@@ -1,7 +1,85 @@
 {
- "generated_at": "2026-12-24T07:49:46.650Z",
+ "generated_at": "2026-12-24T15:37:35.767Z",
  "keep_hours": 48,
  "rows": [
+  {
+   "id": "successfactors:www.afuturewithus.com:1469221433",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Sales Representative | Retail | IKEA YAS",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Abu-Dhabi-Sales-Representative-Retail-IKEA-YAS/1469221433/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "24 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-24T15:37:26.986Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1469221633",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Sales Assistant | Retail | IKEA YAS",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Abu-Dhabi-Sales-Assistant-Retail-IKEA-YAS/1469221633/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "24 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-24T15:37:26.986Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1469223033",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "B2C Planning Advisor | Retail | IKEA YAS",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Abu-Dhabi-B2C-Planning-Advisor-Retail-IKEA-YAS/1469223033/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "24 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-24T15:37:26.986Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1469255733",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Forklift Operator | Retail | IKEA YAS",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Abu-Dhabi-Forklift-Operator-Retail-IKEA-YAS/1469255733/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "24 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-24T15:37:26.986Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1469267733",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Visual Merchandiser | Retail | IKEA Jebel Ali",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Dubai-Visual-Merchandiser-Retail-IKEA-Jebel-Ali/1469267733/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "24 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-24T15:37:26.986Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1469273633",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "System Analyst | Retail | IKEA RSO Jebel Ali",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Dubai-System-Analyst-Retail-IKEA-RSO-Jebel-Ali/1469273633/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "24 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-24T15:37:26.986Z"
+  },
   {
    "id": "successfactors:www.afuturewithus.com:1469212633",
    "source": "successfactors",
@@ -105,32 +183,6 @@
    "listed_date": "22 Dec 2026",
    "second_hand": false,
    "first_seen": "2026-12-22T16:14:47.073Z"
-  },
-  {
-   "id": "successfactors:careers.ega.ae:1468493933",
-   "source": "successfactors",
-   "company": "Emirates Global Aluminium (EGA)",
-   "title": "Senior Officer - Chartering Operations",
-   "location": "Abu Dhabi, United Arab Emirates",
-   "url": "https://careers.ega.ae/job/Abu-Dhabi-Senior-Officer-Chartering-Operations/1468493933/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "",
-   "second_hand": false,
-   "first_seen": "2026-12-22T08:44:04.030Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1460888633",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Sales Supply & Support Group Leader | Retail | IKEA YAS",
-   "location": "Abu Dhabi, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Abu-Dhabi-Sales-Supply-&-Support-Group-Leader-Retail-IKEA-YAS/1460888633/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "26 Nov 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-22T08:44:04.030Z"
   }
  ]
 }
