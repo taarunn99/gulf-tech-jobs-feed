@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:47:11.374Z",
+ "generated_at": "2026-12-26T13:49:25.172Z",
  "keep_hours": 48,
  "rows": [
   {
@@ -144,19 +144,6 @@
    "listed_date": "24 Dec 2026",
    "second_hand": false,
    "first_seen": "2026-12-24T15:37:26.986Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1469212633",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Graphic Communication Leader | Retail | IKEA Jebel Ali",
-   "location": "Dubai, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Dubai-Graphic-Communication-Leader-Retail-IKEA-Jebel-Ali/1469212633/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "24 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-24T07:49:35.424Z"
   }
  ]
 }
