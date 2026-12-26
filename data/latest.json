@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:49:25.172Z",
+ "generated_at": "2026-12-26T18:45:50.186Z",
  "keep_hours": 48,
  "rows": [
   {
@@ -66,84 +66,6 @@
    "listed_date": "14 Dec 2026",
    "second_hand": false,
    "first_seen": "2026-12-25T07:44:22.238Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1469221433",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Sales Representative | Retail | IKEA YAS",
-   "location": "Abu Dhabi, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Abu-Dhabi-Sales-Representative-Retail-IKEA-YAS/1469221433/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "24 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-24T15:37:26.986Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1469221633",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Sales Assistant | Retail | IKEA YAS",
-   "location": "Abu Dhabi, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Abu-Dhabi-Sales-Assistant-Retail-IKEA-YAS/1469221633/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "24 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-24T15:37:26.986Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1469223033",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "B2C Planning Advisor | Retail | IKEA YAS",
-   "location": "Abu Dhabi, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Abu-Dhabi-B2C-Planning-Advisor-Retail-IKEA-YAS/1469223033/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "24 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-24T15:37:26.986Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1469255733",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Forklift Operator | Retail | IKEA YAS",
-   "location": "Abu Dhabi, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Abu-Dhabi-Forklift-Operator-Retail-IKEA-YAS/1469255733/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "24 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-24T15:37:26.986Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1469267733",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Visual Merchandiser | Retail | IKEA Jebel Ali",
-   "location": "Dubai, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Dubai-Visual-Merchandiser-Retail-IKEA-Jebel-Ali/1469267733/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "24 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-24T15:37:26.986Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1469273633",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "System Analyst | Retail | IKEA RSO Jebel Ali",
-   "location": "Dubai, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Dubai-System-Analyst-Retail-IKEA-RSO-Jebel-Ali/1469273633/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "24 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-24T15:37:26.986Z"
   }
  ]
 }
