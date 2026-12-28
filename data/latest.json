@@ -1,7 +1,33 @@
 {
- "generated_at": "2026-12-28T00:00:12.911Z",
+ "generated_at": "2026-12-28T06:00:13.245Z",
  "keep_hours": 48,
  "rows": [
+  {
+   "id": "successfactors:careers.ega.ae:1460858833",
+   "source": "successfactors",
+   "company": "Emirates Global Aluminium (EGA)",
+   "title": "Utility Operator",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://careers.ega.ae/job/Abu-Dhabi-Utility-Operator/1460858833/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "",
+   "second_hand": false,
+   "first_seen": "2026-12-28T06:00:04.365Z"
+  },
+  {
+   "id": "successfactors:jobdetails.nestle.com:1469371133",
+   "source": "successfactors",
+   "company": "Nestle",
+   "title": "MENA Primary Logistics Cost Optimizer",
+   "location": "Dubai, AE, 644317",
+   "url": "https://jobdetails.nestle.com/job/Dubai-MENA-Primary-Logistics-Cost-Optimizer-644317/1469371133/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "Dec 28, 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-28T06:00:04.365Z"
+  },
   {
    "id": "successfactors:www.afuturewithus.com:1426651733",
    "source": "successfactors",
