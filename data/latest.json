@@ -1,7 +1,46 @@
 {
- "generated_at": "2026-12-28T06:00:13.245Z",
+ "generated_at": "2026-12-28T16:19:47.955Z",
  "keep_hours": 48,
  "rows": [
+  {
+   "id": "successfactors:careers.ega.ae:1469415333",
+   "source": "successfactors",
+   "company": "Emirates Global Aluminium (EGA)",
+   "title": "Administrator - Salary Admin",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://careers.ega.ae/job/Abu-Dhabi-Administrator-Salary-Admin/1469415333/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "",
+   "second_hand": false,
+   "first_seen": "2026-12-28T16:19:39.742Z"
+  },
+  {
+   "id": "successfactors:jobsearch.alstom.com:1469433133",
+   "source": "successfactors",
+   "company": "Alstom",
+   "title": "Engineer (UAE National)",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://jobsearch.alstom.com/job/Dubai-Engineer-%28UAE-National%29/1469433133/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "28 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-28T16:19:39.742Z"
+  },
+  {
+   "id": "successfactors:www.afuturewithus.com:1469454933",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Sales Supervisor - Al Futtaim Health - Dubai Festival City - Dubai",
+   "location": "United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Sales-Supervisor-Al-Futtaim-Health-Dubai-Festival-City-Dubai/1469454933/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "28 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-28T16:19:39.742Z"
+  },
   {
    "id": "successfactors:careers.ega.ae:1460858833",
    "source": "successfactors",
