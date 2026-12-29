@@ -1,19 +1,19 @@
 {
- "started_at": "2026-12-28T16:19:39.742Z",
- "finished_at": "2026-12-28T16:19:47.955Z",
+ "started_at": "2026-12-29T00:45:42.814Z",
+ "finished_at": "2026-12-29T00:45:50.874Z",
  "first_run": false,
  "sources": {
   "successfactors:www.afuturewithus.com": {
    "ok": true,
    "status": 200,
-   "listed": 141,
-   "new": 1
+   "listed": 138,
+   "new": 0
   },
   "successfactors:careers.ega.ae": {
    "ok": true,
    "status": 200,
    "listed": 10,
-   "new": 1
+   "new": 0
   },
   "successfactors:jobs.halliburton.com": {
    "ok": true,
@@ -31,14 +31,14 @@
    "ok": true,
    "status": 200,
    "listed": 1,
-   "new": 1
+   "new": 0
   }
  },
  "workday_test": [
   {
    "host": "mastercard.wd1.myworkdayjobs.com",
    "status": 429,
-   "ms": 49,
+   "ms": 62,
    "total": null
   },
   {
