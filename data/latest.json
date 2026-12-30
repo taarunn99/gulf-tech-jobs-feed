@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:58:51.012Z",
+ "generated_at": "2026-12-30T17:35:58.454Z",
  "keep_hours": 48,
  "rows": [
   {
@@ -27,32 +27,6 @@
    "listed_date": "29 Dec 2026",
    "second_hand": false,
    "first_seen": "2026-12-29T07:44:35.836Z"
-  },
-  {
-   "id": "successfactors:jobsearch.alstom.com:1469433133",
-   "source": "successfactors",
-   "company": "Alstom",
-   "title": "Engineer (UAE National)",
-   "location": "Dubai, United Arab Emirates",
-   "url": "https://jobsearch.alstom.com/job/Dubai-Engineer-%28UAE-National%29/1469433133/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "28 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-28T16:19:39.742Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1469454933",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Sales Supervisor - Al Futtaim Health - Dubai Festival City - Dubai",
-   "location": "United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Sales-Supervisor-Al-Futtaim-Health-Dubai-Festival-City-Dubai/1469454933/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "28 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-28T16:19:39.742Z"
   }
  ]
 }
