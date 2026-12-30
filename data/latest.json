@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T02:47:03.918Z",
+ "generated_at": "2026-12-30T09:58:51.012Z",
  "keep_hours": 48,
  "rows": [
   {
@@ -29,19 +29,6 @@
    "first_seen": "2026-12-29T07:44:35.836Z"
   },
   {
-   "id": "successfactors:careers.ega.ae:1469415333",
-   "source": "successfactors",
-   "company": "Emirates Global Aluminium (EGA)",
-   "title": "Administrator - Salary Admin",
-   "location": "Abu Dhabi, United Arab Emirates",
-   "url": "https://careers.ega.ae/job/Abu-Dhabi-Administrator-Salary-Admin/1469415333/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "",
-   "second_hand": false,
-   "first_seen": "2026-12-28T16:19:39.742Z"
-  },
-  {
    "id": "successfactors:jobsearch.alstom.com:1469433133",
    "source": "successfactors",
    "company": "Alstom",
@@ -66,32 +53,6 @@
    "listed_date": "28 Dec 2026",
    "second_hand": false,
    "first_seen": "2026-12-28T16:19:39.742Z"
-  },
-  {
-   "id": "successfactors:careers.ega.ae:1460858833",
-   "source": "successfactors",
-   "company": "Emirates Global Aluminium (EGA)",
-   "title": "Utility Operator",
-   "location": "Abu Dhabi, United Arab Emirates",
-   "url": "https://careers.ega.ae/job/Abu-Dhabi-Utility-Operator/1460858833/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "",
-   "second_hand": false,
-   "first_seen": "2026-12-28T06:00:04.365Z"
-  },
-  {
-   "id": "successfactors:jobdetails.nestle.com:1469371133",
-   "source": "successfactors",
-   "company": "Nestle",
-   "title": "MENA Primary Logistics Cost Optimizer",
-   "location": "Dubai, AE, 644317",
-   "url": "https://jobdetails.nestle.com/job/Dubai-MENA-Primary-Logistics-Cost-Optimizer-644317/1469371133/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "Dec 28, 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-28T06:00:04.365Z"
   }
  ]
 }
