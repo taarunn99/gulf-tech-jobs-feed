@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-31T11:39:57.357Z",
+ "generated_at": "2026-12-31T19:04:57.928Z",
  "keep_hours": 48,
  "rows": [
+  {
+   "id": "successfactors:www.afuturewithus.com:1469993833",
+   "source": "successfactors",
+   "company": "Al-Futtaim",
+   "title": "Parts Advisor - Retail",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://www.afuturewithus.com/job/Dubai-Parts-Advisor-Retail/1469993833/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "31 Dec 2026",
+   "second_hand": false,
+   "first_seen": "2026-12-31T19:04:47.535Z"
+  },
   {
    "id": "successfactors:careers.ega.ae:1415777133",
    "source": "successfactors",
@@ -53,19 +66,6 @@
    "listed_date": "31 Dec 2026",
    "second_hand": false,
    "first_seen": "2026-12-31T03:36:51.004Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1449904633",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Project Coordinator | Real Estate | Construction",
-   "location": "Dubai, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Dubai-Project-Coordinator-Real-Estate-Construction/1449904633/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "18 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-29T15:59:20.324Z"
   }
  ]
 }
