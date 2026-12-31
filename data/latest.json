@@ -1,14 +1,40 @@
 {
- "generated_at": "2026-12-31T03:36:59.677Z",
+ "generated_at": "2026-12-31T11:39:57.357Z",
  "keep_hours": 48,
  "rows": [
+  {
+   "id": "successfactors:careers.ega.ae:1415777133",
+   "source": "successfactors",
+   "company": "Emirates Global Aluminium (EGA)",
+   "title": "Graduate Trainee - Finance",
+   "location": "Dubai, United Arab Emirates",
+   "url": "https://careers.ega.ae/job/Dubai-Graduate-Trainee-Finance/1415777133/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "",
+   "second_hand": false,
+   "first_seen": "2026-12-31T11:39:48.192Z"
+  },
+  {
+   "id": "successfactors:careers.ega.ae:1469931233",
+   "source": "successfactors",
+   "company": "Emirates Global Aluminium (EGA)",
+   "title": "Legal Counsel (UAE Law)",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "url": "https://careers.ega.ae/job/Abu-Dhabi-Legal-Counsel-%28UAE-Law%29/1469931233/",
+   "posted_at": null,
+   "posted_precision": "unknown",
+   "listed_date": "",
+   "second_hand": false,
+   "first_seen": "2026-12-31T11:39:48.192Z"
+  },
   {
    "id": "successfactors:www.afuturewithus.com:1469915433",
    "source": "successfactors",
    "company": "Al-Futtaim",
-   "title": "Sonographer - Outpatient | HealthHub | Al-Futtaim Health | Clinics, Dubai",
+   "title": "Sonographer - Outpatient | HealthHub | Al-Futtaim Health | Dubai",
    "location": "United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Sonographer-Outpatient-HealthHub-Al-Futtaim-Health-Clinics%2C-Dubai/1469915433/",
+   "url": "https://www.afuturewithus.com/job/Sonographer-Outpatient-HealthHub-Al-Futtaim-Health-Dubai/1469915433/",
    "posted_at": null,
    "posted_precision": "unknown",
    "listed_date": "31 Dec 2026",
@@ -40,19 +66,6 @@
    "listed_date": "18 Dec 2026",
    "second_hand": false,
    "first_seen": "2026-12-29T15:59:20.324Z"
-  },
-  {
-   "id": "successfactors:www.afuturewithus.com:1469555533",
-   "source": "successfactors",
-   "company": "Al-Futtaim",
-   "title": "Parts Manager | Al-Futtaim Automotive | FAMCO",
-   "location": "Dubai, United Arab Emirates",
-   "url": "https://www.afuturewithus.com/job/Dubai-Parts-Manager-Al-Futtaim-Automotive-FAMCO/1469555533/",
-   "posted_at": null,
-   "posted_precision": "unknown",
-   "listed_date": "29 Dec 2026",
-   "second_hand": false,
-   "first_seen": "2026-12-29T07:44:35.836Z"
   }
  ]
 }
