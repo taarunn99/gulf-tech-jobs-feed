@@ -1,6 +1,6 @@
 {
- "started_at": "2027-01-01T22:19:42.480Z",
- "finished_at": "2027-01-01T22:19:50.479Z",
+ "started_at": "2027-01-02T02:53:06.822Z",
+ "finished_at": "2027-01-02T02:53:15.134Z",
  "first_run": false,
  "sources": {
   "successfactors:www.afuturewithus.com": {
@@ -38,13 +38,13 @@
   {
    "host": "mastercard.wd1.myworkdayjobs.com",
    "status": 429,
-   "ms": 66,
+   "ms": 116,
    "total": null
   },
   {
    "host": "visa.wd5.myworkdayjobs.com",
    "status": 429,
-   "ms": 65,
+   "ms": 108,
    "total": null
   }
  ],
